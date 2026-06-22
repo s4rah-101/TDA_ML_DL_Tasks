@@ -1,4 +1,3 @@
-# TDA_ML_DL_Tasks
 # Traffic Volume Prediction Using Ensemble Learning Algorithms (From Scratch)
 
 ## Overview
